@@ -12,6 +12,7 @@ _There are no known issues with the 2.1 release._
 
 | Date<br/>identified | Vulnerability | Severity | Package | Affected <br/>versions | CVE | Fixed <br/>in |
 |---------------------|---------------|----------|---------|------------------------|-----|---------------|
+| 2026-04-16 | jackson-mapper-asl (org.codehaus.jackson) is EOL and remains as a transitive dependency required by Apache Spark and Hive. The version has been updated to the Red Hat patched build (1.9.14.jdk17-redhat-00001) which includes JDK 17 compatibility fixes. Full migration to com.fasterxml.jackson (Jackson 2.x) is not feasible without upstream Spark/Hive changes. | Moderate | org.codehaus.jackson:jackson-mapper-asl | 1.9.x | N/A (EOL) | N/A |
 
 # How to Upgrade
 
